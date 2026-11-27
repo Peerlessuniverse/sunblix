@@ -41,9 +41,9 @@ export default function HeroScene({ onOpenQuote, onOpenCatalogue }) {
               className="hero-button yellow catalogue"
               id="heroBtnCatalogue"
               style={{ cursor: 'pointer', border: 'none', display: 'inline-flex', alignItems: 'center', textDecoration: 'none' }}
-              aria-label="Download Katalog Resmi SUNBLIX 2026"
+              aria-label="Download Company Profile SUNBLIX 2026"
             >
-              Catalogue
+              Company Profile
             </Link>
           </div>
 

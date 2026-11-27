@@ -187,10 +187,10 @@ function LeadIntakeWizard() {
       // Trigger auto-download katalog jika pengunjung berasal dari tombol Katalog Hero
       if (isCatalogueLead && typeof window !== 'undefined') {
         try {
-          const pdfPath = '/SUNBLIX%20KATALOG%202026%20NEW.pdf';
+          const pdfPath = '/SUNBLIX_COMPANY_PROFILE_2026.pdf';
           const downloadLink = document.createElement('a');
           downloadLink.href = pdfPath;
-          downloadLink.download = 'SUNBLIX_KATALOG_2026_NEW.pdf';
+          downloadLink.download = 'SUNBLIX_COMPANY_PROFILE_2026.pdf';
           downloadLink.target = '_blank';
           document.body.appendChild(downloadLink);
           downloadLink.click();
@@ -247,12 +247,12 @@ function LeadIntakeWizard() {
               <div className="sbx-cat-box-header">
                 <img
                   src="/asset/katalog_cover.jpg"
-                  alt="Cover Katalog SUNBLIX 2026"
+                  alt="Cover Company Profile SUNBLIX 2026"
                   className="sbx-cat-box-cover"
                 />
                 <div className="sbx-cat-box-info">
                   <div className="sbx-cat-box-badge">Official Document 2026</div>
-                  <div className="sbx-cat-box-title">Katalog Resmi SUNBLIX (PDF)</div>
+                  <div className="sbx-cat-box-title">Company Profile SUNBLIX (PDF)</div>
                   <div className="sbx-cat-box-sub">
                     Spesifikasi Lengkap Modul Surya Tier-1, Hybrid Inverter & Baterai LiFePO4
                   </div>
@@ -260,18 +260,18 @@ function LeadIntakeWizard() {
               </div>
 
               <a
-                href="/SUNBLIX%20KATALOG%202026%20NEW.pdf"
-                download="SUNBLIX_KATALOG_2026_NEW.pdf"
+                href="/SUNBLIX_COMPANY_PROFILE_2026.pdf"
+                download="SUNBLIX_COMPANY_PROFILE_2026.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="sbx-btn-download-cat-primary"
               >
                 <span style={{ fontSize: '18px' }}>📥</span>
-                <span>Unduh Katalog Resmi SUNBLIX 2026 (PDF)</span>
+                <span>Unduh Company Profile SUNBLIX 2026 (PDF)</span>
               </a>
 
               <div className="sbx-cat-box-meta">
-                <span>✓ File Resmi PDF (~3.8 MB)</span>
+                <span>✓ File Resmi PDF (~2,4 MB)</span>
                 <span>•</span>
                 <span>Edisi Terbaru 2026</span>
               </div>
@@ -331,11 +331,11 @@ function LeadIntakeWizard() {
                 <div className="sbx-catalogue-intent-badge">📥</div>
                 <div>
                   <div className="sbx-catalogue-intent-title">
-                    <span>Permintaan Unduh Katalog Resmi SUNBLIX 2026</span>
+                    <span>Permintaan Unduh Company Profile SUNBLIX 2026</span>
                     <span className="sbx-catalogue-tag-pill">Edisi 2026</span>
                   </div>
                   <div className="sbx-catalogue-intent-desc">
-                    Silakan lengkapi informasi kebutuhan & spesifikasi bangunan Anda di bawah ini. Tombol download file PDF katalog lengkap akan otomatis terbuka setelah seluruh data selesai diisi.
+                    Silakan lengkapi informasi kebutuhan & spesifikasi bangunan Anda di bawah ini. Tombol download file PDF company profile akan otomatis terbuka setelah seluruh data selesai diisi.
                   </div>
                 </div>
               </div>
@@ -823,7 +823,7 @@ function LeadIntakeWizard() {
                   <div style={{ marginTop: '16px', padding: '14px 18px', background: '#fef3c7', border: '1.5px solid #fde68a', borderRadius: '14px', fontSize: '13px', color: '#92400e', display: 'flex', alignItems: 'center', gap: '12px', textAlign: 'left' }}>
                     <span style={{ fontSize: '24px' }}>📥</span>
                     <div>
-                      <strong>Akses Download Langsung:</strong> Setelah Anda menekan tombol <em>"Kirim Kebutuhan PLTS Saya ⚡"</em> di bawah, dokumen PDF <strong>Katalog Resmi SUNBLIX 2026</strong> akan otomatis terbuka untuk diunduh.
+                      <strong>Akses Download Langsung:</strong> Setelah Anda menekan tombol <em>"Kirim Kebutuhan PLTS Saya ⚡"</em> di bawah, dokumen PDF <strong>Company Profile SUNBLIX 2026</strong> akan otomatis terbuka untuk diunduh.
                     </div>
                   </div>
                 )}
